@@ -1,0 +1,54 @@
+body{
+    background-color:whitesmoke;
+}
+#mainheading{
+    position:absolute;
+    left:100px;
+    top:200px;
+}
+h1{
+    color: blue;
+    font-size:50px;
+}
+#p{
+    font-size: 25px;
+}
+.box{
+    border: 1px solid black;
+    width:300px;
+    position:absolute;
+    right:200px;
+    top:150px;
+    padding: 15px;
+    
+}
+.box input{
+    height:30px;
+    width:250px;
+    font-size:16px;
+    padding-left:12px;
+    border-radius: 6px;
+    border: 1px solid gray;
+}
+button{
+    height:35px;
+    width:270px;
+    font-size:16px;
+    color: white;
+    border-radius:6px;
+    background-color: blue;
+}
+#fp{
+    color: blue;
+    padding-left:90px;
+}
+#ac{
+    color:white;
+    background-color: rgb(58, 163, 58);
+    cursor: pointer;
+    align-items: center;
+    width:200px;
+    margin-left:40px;
+    
+    
+}
